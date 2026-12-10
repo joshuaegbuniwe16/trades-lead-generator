@@ -76,14 +76,10 @@ One row per call. See the full example from a demo run: [`sample_output/DEMO Fit
 
 Full columns: `Rank, Business, Vertical, Phone, Area, Website, Rating, Reviews, Problems found, Has already, Pitch angle, Why them, Opener, Google Maps, Outcome, Notes, Follow-up date`. The last three are filled in by the caller and feed the next day's run.
 
-## AI fallback
-
-The pipeline runs on a Mac with launchd. If the Mac job doesn't run, a scheduled Claude Code agent checks for today's sheet at 07:45. If it's missing, the agent rebuilds it in the same format: it reads past sheets for follow-ups and dedupe, searches Google Maps, and writes the CSV back to the shared folder. It marks any website it couldn't open as "not checked yet" instead of guessing.
-
 ## Data and compliance
 
 - Public business listings only. No personal mobile numbers scraped from other sites.
-- Every number is checked against the Corporate TPS before a first call, and `do not call` is permanent.
+- A `do not call` outcome is permanent: that business never appears on a sheet again.
 - Real call sheets, the master table and the API key are git-ignored. Everything in this repo uses made-up businesses.
 
 ## Run it
@@ -129,4 +125,4 @@ sample_output/           a demo call sheet
 
 ## Tech
 
-Python (standard library) · Google Places API (New) · CSV · launchd · GitHub Actions · Claude Code
+Python (standard library) · Google Places API (New) · CSV · launchd · GitHub Actions
