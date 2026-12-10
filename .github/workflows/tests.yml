@@ -1,0 +1,21 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Unit and end-to-end tests (no network, no API key)
+        run: python -m unittest discover -s tests -v
+      - name: Demo run
+        run: python scout.py --demo && cat "output/Fitters/DEMO Fitters Call Sheet.csv"

@@ -1,0 +1,12 @@
+# Secrets
+.env
+
+# Pipeline state and real outputs (contain business contact details)
+output/
+data/prospects.csv
+data/state.json
+logs/
+
+__pycache__/
+*.pyc
+.DS_Store

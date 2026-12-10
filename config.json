@@ -1,0 +1,87 @@
+{
+  "daily_calls": 20,
+  "searches_per_run": 8,
+  "min_rating": 0,
+  "min_reviews": 10,
+  "max_reviews": 400,
+  "verticals": {
+    "fitters": {
+      "weight": 1.0,
+      "queries": [
+        "kitchen fitter",
+        "bathroom fitter",
+        "kitchen showroom",
+        "bathroom showroom",
+        "kitchen and bathroom renovation company"
+      ],
+      "opener": "Hi, I'm Josh from Niqence. We help fitters turn more quote requests into signed jobs with instant replies and follow-ups. Am I speaking to the owner?",
+      "active": true
+    },
+    "clinics": {
+      "weight": 1.3,
+      "queries": [
+        "private dental practice",
+        "aesthetics clinic",
+        "private physiotherapy clinic",
+        "private GP clinic"
+      ],
+      "opener": "Hi, is that the practice manager? I'm Josh from Niqence. We set up systems that reply to every new patient enquiry within a minute and text back missed calls, so fewer patients book somewhere else. Have you got two minutes?",
+      "active": false
+    },
+    "events": {
+      "weight": 1.2,
+      "queries": [
+        "wedding planner",
+        "event venue hire",
+        "event management company"
+      ],
+      "opener": "Hi, I'm Josh from Niqence. We help event businesses fill more dates by catching every enquiry and following up automatically. Who looks after your bookings?",
+      "active": false
+    }
+  },
+  "areas": [
+    "Tottenham",
+    "Wood Green",
+    "Palmers Green",
+    "Enfield",
+    "Edmonton",
+    "Southgate",
+    "Muswell Hill",
+    "Crouch End",
+    "Finchley",
+    "Whetstone",
+    "Barnet",
+    "Islington",
+    "Highbury",
+    "Stoke Newington",
+    "Hackney",
+    "Walthamstow",
+    "Chingford",
+    "Woodford",
+    "Hampstead"
+  ],
+  "exclude_name_words": [
+    "Bupa",
+    "mydentist",
+    "Boots",
+    "Specsavers",
+    "Howdens",
+    "Wickes",
+    "B&Q",
+    "Magnet",
+    "Wren",
+    "Benchmarx",
+    "IKEA",
+    "Homebase",
+    "Nuffield",
+    "Spire",
+    "HCA",
+    "Virgin",
+    "Topps Tiles",
+    "Victoria Plum",
+    "Dental Care UK",
+    "Portman",
+    "NHS"
+  ],
+  "low_rating": 4.0
+}

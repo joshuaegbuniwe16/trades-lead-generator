@@ -1,0 +1,236 @@
+{
+ "clinics": [
+  {
+   "id": "demo-c1",
+   "displayName": {
+    "text": "Brightwell Dental Studio"
+   },
+   "formattedAddress": "12 High Rd, London N17 6AB, UK",
+   "nationalPhoneNumber": "020 7946 0101",
+   "websiteUri": "https://brightwelldental.wixsite.com/home",
+   "rating": 4.8,
+   "userRatingCount": 64,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=1"
+  },
+  {
+   "id": "demo-c2",
+   "displayName": {
+    "text": "Lumen Skin Clinic"
+   },
+   "formattedAddress": "3 Green Lanes, London N13 4BS, UK",
+   "nationalPhoneNumber": "020 7946 0102",
+   "rating": 4.9,
+   "userRatingCount": 27,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=2"
+  },
+  {
+   "id": "demo-c3",
+   "displayName": {
+    "text": "Bupa Dental Care Demo"
+   },
+   "formattedAddress": "1 Mall, London N22 6YQ, UK",
+   "nationalPhoneNumber": "020 7946 0103",
+   "rating": 4.2,
+   "userRatingCount": 900,
+   "businessStatus": "OPERATIONAL"
+  },
+  {
+   "id": "demo-c4",
+   "displayName": {
+    "text": "Northside Physio"
+   },
+   "formattedAddress": "88 Fore St, London N9 0PA, UK",
+   "nationalPhoneNumber": "020 7946 0104",
+   "websiteUri": "https://northsidephysio.co.uk",
+   "rating": 3.4,
+   "userRatingCount": 40,
+   "businessStatus": "OPERATIONAL"
+  }
+ ],
+ "events": [
+  {
+   "id": "demo-e1",
+   "displayName": {
+    "text": "Ivory Lane Weddings"
+   },
+   "formattedAddress": "Studio 4, London E17 7JN, UK",
+   "nationalPhoneNumber": "020 7946 0201",
+   "websiteUri": "https://www.instagram.com/ivorylaneweddings",
+   "rating": 5.0,
+   "userRatingCount": 18,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=3"
+  },
+  {
+   "id": "demo-e2",
+   "displayName": {
+    "text": "The Gaslight Rooms"
+   },
+   "formattedAddress": "20 Church St, London N16 0LU, UK",
+   "nationalPhoneNumber": "020 7946 0202",
+   "websiteUri": "https://gaslightrooms.co.uk",
+   "rating": 4.6,
+   "userRatingCount": 212,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=4"
+  }
+ ],
+ "fitters": [
+  {
+   "id": "demo-f1",
+   "displayName": {
+    "text": "Oakline Kitchens"
+   },
+   "formattedAddress": "5 Aldermans Hill, London N13 4YD, UK",
+   "nationalPhoneNumber": "020 7946 0301",
+   "rating": 4.7,
+   "userRatingCount": 33,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=5"
+  },
+  {
+   "id": "demo-f2",
+   "displayName": {
+    "text": "Harbour Bathrooms"
+   },
+   "formattedAddress": "Unit 2, London EN1 1AA, UK",
+   "nationalPhoneNumber": "020 7946 0302",
+   "websiteUri": "https://www.checkatrade.com/trades/harbourbathrooms",
+   "rating": 4.5,
+   "userRatingCount": 9,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=6"
+  },
+  {
+   "id": "demo-f3",
+   "displayName": {
+    "text": "Closed Down Kitchens"
+   },
+   "formattedAddress": "London N8 9AA, UK",
+   "nationalPhoneNumber": "020 7946 0303",
+   "rating": 4.9,
+   "userRatingCount": 50,
+   "businessStatus": "CLOSED_PERMANENTLY"
+  },
+  {
+   "id": "demo-f4",
+   "displayName": {
+    "text": "Greenway Bathroom Studio"
+   },
+   "formattedAddress": "44 Fore St, London N18 2SS, UK",
+   "rating": 3.6,
+   "userRatingCount": 21,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=104",
+   "nationalPhoneNumber": "020 7946 0304",
+   "websiteUri": "https://greenwaybathrooms.wixsite.com/home",
+   "regularOpeningHours": {
+    "openNow": true
+   }
+  },
+  {
+   "id": "demo-f5",
+   "displayName": {
+    "text": "Atlas Fitted Kitchens"
+   },
+   "formattedAddress": "9 Station Rd, Barnet EN5 1PL, UK",
+   "rating": 0,
+   "userRatingCount": 0,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=105",
+   "nationalPhoneNumber": "020 7946 0305",
+   "regularOpeningHours": {
+    "openNow": true
+   }
+  },
+  {
+   "id": "demo-f6",
+   "displayName": {
+    "text": "Copperfield Kitchens & Bathrooms"
+   },
+   "formattedAddress": "120 High Rd, London N22 6HE, UK",
+   "rating": 4.8,
+   "userRatingCount": 72,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=106",
+   "nationalPhoneNumber": "020 7946 0306",
+   "websiteUri": "https://www.facebook.com/copperfieldkb",
+   "regularOpeningHours": {
+    "openNow": true
+   }
+  },
+  {
+   "id": "demo-f7",
+   "displayName": {
+    "text": "Howdens - Demo Depot"
+   },
+   "formattedAddress": "Unit 1, London N17 0AA, UK",
+   "rating": 4.5,
+   "userRatingCount": 120,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=107",
+   "nationalPhoneNumber": "020 7946 0307",
+   "regularOpeningHours": {
+    "openNow": true
+   }
+  },
+  {
+   "id": "demo-f8",
+   "displayName": {
+    "text": "MegaReno Group"
+   },
+   "formattedAddress": "1 Retail Park, London N9 0AB, UK",
+   "rating": 4.6,
+   "userRatingCount": 950,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=108",
+   "nationalPhoneNumber": "020 7946 0308",
+   "regularOpeningHours": {
+    "openNow": true
+   }
+  },
+  {
+   "id": "demo-f9",
+   "displayName": {
+    "text": "No Phone Interiors"
+   },
+   "formattedAddress": "2 Mill Ln, London N21 1AA, UK",
+   "rating": 5.0,
+   "userRatingCount": 4,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=109",
+   "regularOpeningHours": {
+    "openNow": true
+   }
+  },
+  {
+   "id": "demo-f10",
+   "displayName": {
+    "text": "Oakline Kitchens (second listing)"
+   },
+   "formattedAddress": "5 Aldermans Hill, London N13 4YD, UK",
+   "rating": 5.0,
+   "userRatingCount": 2,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=110",
+   "nationalPhoneNumber": "020 7946 0301",
+   "regularOpeningHours": {
+    "openNow": true
+   }
+  },
+  {
+   "id": "demo-f11",
+   "displayName": {
+    "text": "Hearth & Tile Installers"
+   },
+   "formattedAddress": "31 Lea Bridge Rd, London E5 9QB, UK",
+   "rating": 5.0,
+   "userRatingCount": 6,
+   "businessStatus": "OPERATIONAL",
+   "googleMapsUri": "https://maps.google.com/?cid=111",
+   "nationalPhoneNumber": "020 7946 0311"
+  }
+ ]
+}
